@@ -18,7 +18,7 @@ The BruteForceDigitsGenerator is responsible for generating PIN codes with array
 The PIN code generator is based on incrementing value and moving its digits into slots replacing by that: zeros.
  
 For separate digits, its uses a nonmodulo math formula that I have created for porpuse of this code:    
-<br />$\rfloor(  \frac{a - \rfloor(\frac{a}{10^b} * 10^b) }{ 10 ^ c } )$<br />    
+<br />$\rfloor(  \frac{a - \rfloor(\frac{a}{10^b})* 10^b }{ 10 ^ c } )$<br />    
 Where:  
 $a =$ value  
 $i =$ digit index  
